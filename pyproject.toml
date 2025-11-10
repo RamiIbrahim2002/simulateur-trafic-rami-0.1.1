@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simulateur-trafic-rami"
+version = "0.1.1"
+description = "Simulateur modulaire de trafic routier"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "simulateur_trafic maintainers"}]
+keywords = ["traffic", "simulation", "mobility"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+]
+
+[project.urls]
+Homepage = "https://example.com/simulateur_trafic"
+Source = "https://example.com/simulateur_trafic/source"
+
+[tool.setuptools]
+packages = {find = {include = ["simulateur_trafic*"]}}
+
+[tool.setuptools.package-data]
+"simulateur_trafic" = ["data/*.json"]

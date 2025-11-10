@@ -1,0 +1,76 @@
+{
+  "routes": [
+    {
+      "nom": "R1",
+      "longueur": 1500,
+      "limite_vitesse": 20,
+      "depart": "I1",
+      "arrivee": "I2"
+    },
+    {
+      "nom": "R2",
+      "longueur": 800,
+      "limite_vitesse": 15,
+      "depart": "I2",
+      "arrivee": "I3"
+    },
+    {
+      "nom": "R3",
+      "longueur": 1200,
+      "limite_vitesse": 18,
+      "depart": "I3",
+      "arrivee": "I1"
+    },
+    {
+      "nom": "R4",
+      "longueur": 900,
+      "limite_vitesse": 12,
+      "depart": "I2",
+      "arrivee": "I1"
+    },
+    {
+      "nom": "R5",
+      "longueur": 700,
+      "limite_vitesse": 14,
+      "depart": "I3",
+      "arrivee": "I2"
+    }
+  ],
+  "intersections": [
+    {
+      "nom": "I1",
+      "routes_sortantes": ["R1"],
+      "routes_entrantes": ["R3", "R4"]
+    },
+    {
+      "nom": "I2",
+      "routes_sortantes": ["R2", "R4"],
+      "routes_entrantes": ["R1", "R5"]
+    },
+    {
+      "nom": "I3",
+      "routes_sortantes": ["R3", "R5"],
+      "routes_entrantes": ["R2"]
+    }
+  ],
+  "vehicules": [
+    {
+      "id": "V1",
+      "route": "R1",
+      "position": 100.0,
+      "vitesse": 15.0
+    },
+    {
+      "id": "V2",
+      "route": "R2",
+      "position": 300.0,
+      "vitesse": 12.0
+    },
+    {
+      "id": "V3",
+      "route": "R3",
+      "position": 50.0,
+      "vitesse": 16.0
+    }
+  ]
+}
